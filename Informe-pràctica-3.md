@@ -6,8 +6,7 @@ Bàsicament he hagut de modificar el codi de game_controller, tot i que he fet a
 
 * En el game_controller(s'ha modificat el següent codi per tal de aconseguir posar el numero de cartes desitgades per l'usuari):
 
-> var json = localStorage.getItem("config") || '{"cards":2,"dificulty":"hard"}';
-
+>>  var json = localStorage.getItem("config") || '{"cards":2,"dificulty":"hard"}';
 > options_data = JSON.parse(json);
 
 > this.num_cards = options_data.cards;
