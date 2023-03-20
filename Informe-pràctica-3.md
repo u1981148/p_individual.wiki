@@ -4,13 +4,13 @@ En aquesta pràctica hem hagut de treballar amb javaScript i Vue per poder soluc
 
 Bàsicament he hagut de modificar el codi de game_controller, tot i que he fet algunes modificacions en l'HTML i en js options, per tal de fer algunes petites modificacions per millor funcionament de la web.
 
-En el game_controller(s'ha modificat el següent codi per tal de aconseguir posar el numero de cartes desitgades per l'usuari):
+* En el game_controller(s'ha modificat el següent codi per tal de aconseguir posar el numero de cartes desitgades per l'usuari):
 
 var json = localStorage.getItem("config") || '{"cards":2,"dificulty":"hard"}';
 options_data = JSON.parse(json);
 this.num_cards = options_data.cards;
 
-En el game_controller(s'ha modificat el següent codi per tal d'aconseguir que les cartes es mostrin al cap d'un temps i que el watch no afecti):
+* En el game_controller(s'ha modificat el següent codi per tal d'aconseguir que les cartes es mostrin al cap d'un temps i que el watch no afecti):
 
 for (var i = 0; i < this.items.length; i++){
 	this.current_card.push({ done: false, texture: this.items[i] });
@@ -23,7 +23,7 @@ setTimeout(() => {
 	}
 }, 2000/(this.dificil));
 
-En el game_controller(s'ha modificat el següent codi per tal de modificar segons la dificultat):
+* En el game_controller(s'ha modificat el següent codi per tal de modificar segons la dificultat):
 
 if (options_data.dificulty == "easy") {
 	this.dificil = 1;
