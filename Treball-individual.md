@@ -8,20 +8,5 @@ Dins la web podem trobar dos modes de joc:
 
 ## 3. Descripció de les parts més rellevants de la implementació
 Dins el codi tenim algunes parts rellevants, que es podrien treballar més tot i que al no tindre un gran coneixement en JavaScript no se si es pot implementar d'una altre forma. Com per exemple:
->let l_partida = null;
-if (sessionStorage.idPartida && localStorage.partides){
-let arrayPartides = JSON.parse(localStorage.partides);
-if (sessionStorage.idPartida < arrayPartides.length)
-l_partida = arrayPartides[sessionStorage.idPartida];
-}
-if (l_partida){
-this.level=l_partida.nivell;
-this.user=l_partida.username;
-...	
-else{
-var json = localStorage.getItem("config") || '{"cards":2,"dificulty":"hard","rPunts":10}';
-this.user = sessionStorage.getItem("playerName","unknown");
-var options_data = JSON.parse(json);
-var cartes_d = options_data.cards;
-
+	Holi
 ## 4. Conclusions i problemes trobats
