@@ -62,7 +62,7 @@ Remarcar el fet de quan guanyes un nivell en el mode infinit:
 	}
 En aquest codi podem veure com tracto de canviar les opcions, per tal de quan es torni a obrir l'escena agafi els nous valors desitjats, també en fer el sessionStorage.idPartida=null aconsegueixo dir-li al programa que no ha de tornar a obrir la partida, ja que ara no estem fent referència a la partida que havíem obert des de les partides guardades.
 
-Un altre part important es el botó que he creat de guardat desde Phaser:
+Una altra part important és el botó que he creat de guardat des de Phaser, la seva funció és comunicar al servidor que ha de guardar la partida amb les característiques actual del Phaser:
 
 	const button = this.add.sprite(this.cameras.main.centerX , this.cameras.main.height - 200, 'boton');
 	button.scaleX = .2;
@@ -110,4 +110,4 @@ Un altre part important es el botó que he creat de guardat desde Phaser:
 		loadpage("../");
         });
 ## 4. Conclusions i problemes trobats
-El problema més gran ha sigut entendre ben bé com funcionava el Phaser i com havia de tractar els temps de la funció **setTimeout()**, una vegada vaig entendre com funcionava vaig poder avançar ràpidament cap al guardat de partides.
+El problema més gran ha sigut entendre ben bé com funcionava el Phaser i com havia de tractar els temps de la funció **setTimeout()**, una vegada vaig entendre com funcionava vaig poder avançar ràpidament cap al guardat de partides. Un cop començat amb el guardat de partides vaig tindre molts problemes per entendre com poder guardar les cartes que ja tenia eliminades, un cop vaig provar de fer un array de booleans vaig poder solucionar el problema poc a poc, tot i que cada vegada que aconseguia un petit avanç sortia un inconvenient, fins a arribar a la solució actual.
