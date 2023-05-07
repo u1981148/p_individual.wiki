@@ -111,3 +111,6 @@ Una altra part important és el botó que he creat de guardat des de Phaser, la 
         });
 ## 4. Conclusions i problemes trobats
 El problema més gran ha sigut entendre ben bé com funcionava el Phaser i com havia de tractar els temps de la funció **setTimeout()**, una vegada vaig entendre com funcionava vaig poder avançar ràpidament cap al guardat de partides. Un cop començat amb el guardat de partides vaig tindre molts problemes per entendre com poder guardar les cartes que ja tenia eliminades, un cop vaig provar de fer un array de booleans vaig poder solucionar el problema poc a poc, tot i que cada vegada que aconseguia un petit avanç sortia un inconvenient, fins a arribar a la solució actual.
+
+## 5. Enllaç a Bas
+[https://bas.udg.edu/~u1981148/PracticaWeb/index.html](https://bas.udg.edu/~u1981148/PracticaWeb/index.html)
